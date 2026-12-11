@@ -20,3 +20,8 @@ print(type(y))
 print(type(z))
 price = '199.0'
 print("цена уменьшена на 10% и составляет:", float(price) * 0.9)
+
+print(type(x))
+
+if type(z) == str:
+    print('z это str')
